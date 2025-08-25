@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>CraftPro — Elegant Product Page</title>
+  <meta name="description" content="High-converting product landing page for digital or physical products."/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <header class="wrap header">
+    <div class="brand">CraftPro</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <section class="wrap hero">
+    <div class="left">
+      <h1>Premium <span id="productTypeLabel">Digital</span> Product</h1>
+      <p class="sub">Everything you need to get results—beautifully packaged, easy to use, and backed by real customer success.</p>
+
+      <div class="price-row">
+        <div class="price">
+          <span class="currency">$</span><span id="priceValue">49</span><span class="per" id="priceUnit">/one‑time</span>
+        </div>
+        <div class="variants">
+          <label>
+            Type
+            <select id="typeSelect">
+              <option value="digital" selected>Digital (instant download)</option>
+              <option value="physical">Physical (ships in 3–5 days)</option>
+            </select>
+          </label>
+          <label id="sizeWrap" class="hidden">
+            Size
+            <select id="sizeSelect">
+              <option>S</option><option>M</option><option>L</option><option>XL</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="cta">
+        <!-- Replace href with Stripe/Gumroad/PayPal link when ready -->
+        <a id="buyBtn" class="btn" href="#" target="_blank" rel="noopener">Buy Now</a>
+        <a class="btn ghost" href="#features">See Features</a>
+      </div>
+
+      <ul class="bullets">
+        <li>Secure checkout</li>
+        <li>Free updates</li>
+        <li>14‑day refund policy</li>
+      </ul>
+    </div>
+
+    <div class="right">
+      <!-- Replace with real product image -->
+      <div class="product-card">
+        <div class="product-img"></div>
+        <div class="thumbs">
+          <div></div><div></div><div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="wrap features">
+    <h2>Why customers choose CraftPro</h2>
+    <div class="grid3">
+      <article><h3>Polished UX</h3><p>Clean layout that highlights value and action.</p></article>
+      <article><h3>Conversion‑Ready</h3><p>Trust signals, bullets, and social proof built‑in.</p></article>
+      <article><h3>Fast & Responsive</h3><p>Lightweight code for great Core Web Vitals.</p></article>
+      <article><h3>Guides & Support</h3><p>Step‑by‑step docs and friendly email support.</p></article>
+      <article><h3>Integrations</h3><p>Stripe, Gumroad, PayPal, and email marketing.</p></article>
+      <article><h3>Licensing</h3><p>Clear terms for personal or commercial use.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap testimonials">
+    <h2>What customers say</h2>
+    <div class="grid3">
+      <blockquote>“Set up in minutes and doubled our conversion rate.” <cite>— Amal</cite></blockquote>
+      <blockquote>“Beautiful design and super easy to customize.” <cite>— Karim</cite></blockquote>
+      <blockquote>“Support replied in 30 minutes—amazing.” <cite>— Lina</cite></blockquote>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap faq">
+    <h2>FAQ</h2>
+    <details open>
+      <summary>Is this for a digital or physical product?</summary>
+      <p>Both. Choose the type in the dropdown—copy and UI adjust automatically.</p>
+    </details>
+    <details>
+      <summary>How do I get the files / tracking?</summary>
+      <p>Digital: instant download link via email. Physical: tracking link sent after dispatch.</p>
+    </details>
+    <details>
+      <summary>Which payment methods are supported?</summary>
+      <p>Stripe, PayPal, and major cards. Replace the “Buy Now” link with your checkout URL.</p>
+    </details>
+  </section>
+
+  <footer class="wrap foot">© <span id="year"></span> CraftPro</footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
